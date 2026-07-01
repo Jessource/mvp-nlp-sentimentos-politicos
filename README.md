@@ -1,5 +1,8 @@
 # MVP - Classificação de Sentimentos em Tweets Políticos
 
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jessource/mvp-nlp-sentimentos-politicos/blob/main/MVP_ML_Analytics_20261.ipynb)
+
 ## Sobre o Projeto
 
 Este projeto foi desenvolvido como MVP da disciplina de Machine Learning & Analytics da PUC-Rio.
@@ -91,6 +94,7 @@ Resultados finais:
 ---
 
 ## Como Executar
+
 
 Basta abrir o notebook:
 
